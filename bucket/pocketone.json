@@ -1,19 +1,19 @@
 {
-    "version": "0.0.1-alpha.16",
+    "version": "0.0.1-alpha.17",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.16/pocketone_0.0.1-alpha.16_windows_amd64.zip",
+            "url": "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.17/pocketone_0.0.1-alpha.17_windows_amd64.zip",
             "bin": [
                 "pocketone.exe"
             ],
-            "hash": "30faee6bcd9373dbe56cb071d9292de3a275dae3ff94ce97c282352d42392a60"
+            "hash": "4961e6c99fe2a5d98791a5a9e0df8fedce160868569650e24b3170172f60b0a6"
         },
         "arm64": {
-            "url": "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.16/pocketone_0.0.1-alpha.16_windows_arm64.zip",
+            "url": "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.17/pocketone_0.0.1-alpha.17_windows_arm64.zip",
             "bin": [
                 "pocketone.exe"
             ],
-            "hash": "85897a51daa85a9b0ac6c675d266d7ff4e75764e691d305c285d07881153c15e"
+            "hash": "9458f8ef3b37d3af06f2f8add15ba6990e9180a7d2070edb6855c24cfe161cfc"
         }
     },
     "homepage": "https://github.com/pocketonehq/pocketone",
